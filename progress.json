@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:45:50.171Z",
+  "generated_at": "2026-12-31T17:45:52.891Z",
   "items": {
     "problem:10": {
       "kind": "problem",
@@ -429,6 +429,32 @@
       "last_pushed_at": "2026-11-17T20:12:35.802Z",
       "language": "python",
       "lines": 57
+    },
+    "problem:1": {
+      "kind": "problem",
+      "id": "1",
+      "title": "Matrix-Vector Dot Product",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1",
+      "path": "problems/0001-matrix-vector-dot-product",
+      "first_solved_at": "2026-11-24T15:40:45.147Z",
+      "last_pushed_at": "2026-11-24T15:40:45.147Z",
+      "language": "python",
+      "lines": 18
+    },
+    "problem:5": {
+      "kind": "problem",
+      "id": "5",
+      "title": "Scalar Multiplication of a Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/5",
+      "path": "problems/0005-scalar-multiplication-of-a-matrix",
+      "first_solved_at": "2026-11-24T23:56:00.730Z",
+      "last_pushed_at": "2026-11-24T23:56:00.730Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
