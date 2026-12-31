@@ -8,6 +8,10 @@ def calculate_matrix_mean(matrix, mode: str) -> torch.Tensor:
     """
     a_t = torch.as_tensor(matrix, dtype=torch.float)
     # Your implementation here
+    
     if mode == "row":
-        return torch.mean(a_t,dim=1)
-    return torch.mean(a_t,dim=0)
+        return torch.mean(a_t, dim=1)
+    elif mode == "column":
+        return torch.mean(a_t, dim=0)
+    else:
+        raise ValueError(f"mode must be 'row' or 'column', got {mode!r}")
