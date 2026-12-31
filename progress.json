@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:37:56.709Z",
+  "generated_at": "2026-12-31T16:40:33.208Z",
   "items": {
     "problem:10": {
       "kind": "problem",
@@ -57,6 +57,19 @@
       "path": "math/0008-vector-norms-and-linear-independence",
       "first_solved_at": "2026-12-31T16:37:55.981Z",
       "last_pushed_at": "2026-12-31T16:37:55.981Z"
+    },
+    "problem:121": {
+      "kind": "problem",
+      "id": "121",
+      "title": "Vector Element-wise Sum",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/121",
+      "path": "problems/0121-vector-element-wise-sum",
+      "first_solved_at": "2026-12-31T16:40:32.524Z",
+      "last_pushed_at": "2026-12-31T16:40:32.524Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
