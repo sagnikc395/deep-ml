@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**6** solved · 2 problems · 0 labs · 4 math · 0 intuition
+**7** solved · 3 problems · 0 labs · 4 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Calculate Covariance Matrix](https://www.deep-ml.com/problems/10) | easy | 2026-12-31 | [solution](problems/0010-calculate-covariance-matrix) |
+| [Dot Product Calculator](https://www.deep-ml.com/problems/83) | easy | 2026-12-31 | [solution](problems/0083-dot-product-calculator) |
 | [Vector Element-wise Sum](https://www.deep-ml.com/problems/121) | easy | 2026-12-31 | [solution](problems/0121-vector-element-wise-sum) |
 
 ## Math
